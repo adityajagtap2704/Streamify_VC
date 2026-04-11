@@ -47,15 +47,38 @@ The application uses WebRTC for media streaming and Socket.IO for signaling, ens
 
 ## 📂 Project Structure
 
+```bash
 streamify_vc/
-│── client/             # React frontend
-│── server/             # Node.js backend
-│── socket/             # Socket.IO logic
-│── controllers/        # Backend controllers
-│── routes/             # API routes
-│── models/             # Database models
-│── utils/              # Helper functions
-│── package.json
+├── client/                     # React Frontend
+│   ├── public/                # Static assets
+│   ├── src/                   # Source files
+│   │   ├── components/        # Reusable UI components
+│   │   ├── pages/             # Application pages (Home, Room, etc.)
+│   │   ├── hooks/             # Custom React hooks
+│   │   ├── context/           # Context API / state management
+│   │   ├── utils/             # Helper functions
+│   │   ├── App.js             # Root component
+│   │   └── index.js           # Entry point
+│   ├── package.json
+│   └── .env
+
+├── server/                     # Backend (Node.js + Express)
+│   ├── controllers/           # Business logic
+│   ├── models/                # MongoDB schemas
+│   ├── routes/                # API routes
+│   ├── middleware/            # Custom middlewares
+│   ├── config/                # DB & server configs
+│   ├── utils/                 # Helper functions
+│   ├── socket/                # Socket.IO logic
+│   ├── server.js              # Main server file
+│   ├── package.json
+│   └── .env
+
+├── .gitignore
+├── README.md
+└── package.json               # Root config (optional)
+```
+
 
 ---
 
