@@ -94,11 +94,13 @@ cd streamify_vc
 #### Client
 
 cd client
+
 npm install
 
 #### Server
 
 cd ../server
+
 npm install
 
 ---
